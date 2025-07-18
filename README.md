@@ -38,6 +38,8 @@ My knowledge is currently limited to:
 - Microsoft + LibreOffice packets
 - Markdown (average, as it is very easy)
 - Databases (beginner-average, used Postgres)
+- Docker (average)
+- AWS EC2
 
 ## Currently Learning
 
