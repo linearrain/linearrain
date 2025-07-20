@@ -11,7 +11,7 @@ My knowledge is currently limited to:
 # Certifications and Education
 
 - CCNA1 Course (Networking) [https://www.credly.com/badges/f6ca0120-1e64-460e-aa2e-15d56abd2264/public_url]
-- STU FIIT (Slovak Technical University in Bratislava) *\[in process, 2nd year\]*
+- STU FIIT (Slovak Technical University in Bratislava) *\[in process, 3nd year\]*
 
 # ✨ Technologies
 
