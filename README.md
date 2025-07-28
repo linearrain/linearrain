@@ -27,7 +27,7 @@ My knowledge is currently limited to:
 - **Svelte (beginner, current priority)**
 - **JavaScript + TS (average, used in front-end parts of my Svelte applications)**
 ### Misc:
-- C++ (between basic and average)
+- C / C++ (average)
 
 ## Tools:
 
