@@ -17,15 +17,17 @@ My knowledge is currently limited to:
 
 ## Programming Languages / Technologies:
 ### Back-End:
-- **Python (average, used for scripts and servers)**
+- **Python (average, used for scripts and servers, current priority)**
 - **Golang (beginner, current priority, written the [Chillbird Radio Server](https://github.com/linearrain/chillbird-radio-server) in it)**
 - **Rust (beginner-average, used for low-level networking projects)**
-- **TypeScript (beginner-average, used for seamless communication with the server-side mainly)** 
+- **TypeScript (average, current priority, used for seamless communication with the server-side mainly)** 
 - **SQL (average)**
 - **Java (basic)**
 ### Front-End:
-- **Svelte (beginner, current priority)**
+- **Svelte (average, current priority)**
 - **JavaScript + TS (average, used in front-end parts of my Svelte applications)**
+- **React (average)**
+- **Vue.js (average)**
 ### Misc:
 - C / C++ (average)
 
