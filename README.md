@@ -30,13 +30,16 @@ My knowledge is currently limited to:
 - **Vue.js (average)**
 ### Misc:
 - C / C++ (average)
+- Analog Electronics (?)
 
 ## Tools:
 
 - Git + Github (average)
+- Docker (average)
+- Kubernetes (beginner)
 - Linux (moderate, Arch-based distros are preferred)
 - Virtual Machines [Hypr-V, Oracle Virtualbox] (average)
-- Wireshark / Packet Analysing (more-or-less moderate for crucial TCP/IP protocols)
+- Wireshark / Packet Analysing (moderate for crucial TCP/IP protocols)
 - Microsoft + LibreOffice packets
 - Markdown (average, as it is very easy)
 - Databases (beginner-average, used Postgres)
@@ -45,15 +48,16 @@ My knowledge is currently limited to:
 
 ## Currently Learning
 
-- **Docker**
 - **Golang**
-- **TypeScript**
+- **Kubernetes**
+- **Ceph / Rook**
 - **CI/CD**
-- **AWS**
 
 ## Future Considerations
 
-- **Kubernetes**
+- **STM32**
+- **ESP32**
+- Advanced Analog Electronics
 <!---
 linearrain/linearrain is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
